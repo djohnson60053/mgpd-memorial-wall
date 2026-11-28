@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-11-27T13:33:55.787823+00:00",
+  "updated_at": "2026-11-28T13:17:45.533891+00:00",
   "officers": [
+    {
+      "name": "Detective Alan Smith",
+      "agency": "Palm Beach County Sheriff's Office | FL",
+      "eow": "November 26, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27941/300/smith-alan.png",
+      "story": "Detective Alan Smith was killed by a wrong-way driver early Thanksgiving morning on I95 S near exit 79C at approximately 5:00 am. Detective Smith was hit head-on by a driver traveling northbound in the southbound lanes of I95 near Palm Beach Gardens.",
+      "url": "https://www.odmp.org/officer/27941-detective-alan-smith"
+    },
     {
       "name": "Corporal Joshua Kerr",
       "agency": "Raytown Police Department | MO",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27924/300/caden-mullins.png",
       "story": "Deputy Sheriff Caden Mullins was killed when his cruiser was struck by a coal truck at the intersection of West Virginia Route 10 and Rum Creek Road at approximately 4:30 PM.",
       "url": "https://www.odmp.org/officer/27924-deputy-sheriff-caden-ryan-mullins"
-    },
-    {
-      "name": "Detective Jeffrey Lee Smith",
-      "agency": "Cherokee Indian Police Department | TR",
-      "eow": "October 23, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27928/300/c_j_smith.png",
-      "story": "Detective Jeffrey Smith suffered a fatal heart attack while engaged in a foot pursuit on Highway 19 near Rocky Top Road in Cherokee, North Carolina. Detective Smith and another officer pulled a struggling suspect from the Oconaluftee River and up the riverbed when Detective Smith collapsed.",
-      "url": "https://www.odmp.org/officer/27928-detective-jeffrey-lee-smith"
     }
   ]
 }
