@@ -1,6 +1,6 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-01T14:24:06.898969+00:00",
+  "updated_at": "2026-12-02T14:31:23.853832+00:00",
   "officers": [
     {
       "name": "Detective Alan Smith",
@@ -33,6 +33,14 @@
       "photo": "https://www.odmp.org/media/image/officer/27936/300/james-devin.jpg",
       "story": "Sergeant Devin James was killed while assisting in a suspect pursuit on Hwy 258 N near the Hwy 13 intersection just before 9:00 pm. At approximately 8:20 pm, deputies from the Greene County Sheriff's Office were deployed to assist the Farmville Police Department with a pursuit that crossed into Greene County.",
       "url": "https://www.odmp.org/officer/27936-sergeant-devin-james"
+    },
+    {
+      "name": "Sergeant Brian D. Koenes",
+      "agency": "Ludlow Police Department | KY",
+      "eow": "November 9, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27942/300/c_Koenes.jpg",
+      "story": "Sergeant Brian Koenes suffered a fatal heart attack while participating in physical training after completing a 12-hour shift. While on duty, Sergeant Koenes assisted with a mentally ill patient, responded to a medical emergency call, and was immediately dispatched to the scene of an active robbery in Fort Wright.",
+      "url": "https://www.odmp.org/officer/27942-sergeant-brian-d-koenes"
     },
     {
       "name": "Deputy Sheriff Parker Perry",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27926/300/c_ryan-terpsma.jpg",
       "story": "Deputy Sheriff Ryan Terpsma was shot and killed while responding to a disturbance call at 119 Lone Pine Trail in Eureka. Around 8:23 p.m., Deputy Terpsma and a Eureka police officer arrived at the home and were fired upon by a man inside the home.",
       "url": "https://www.odmp.org/officer/27926-deputy-sheriff-ryan-terpsma"
-    },
-    {
-      "name": "Deputy Sheriff Caden Ryan Mullins",
-      "agency": "Logan County Sheriff's Office | WV",
-      "eow": "October 24, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27924/300/caden-mullins.png",
-      "story": "Deputy Sheriff Caden Mullins was killed when his cruiser was struck by a coal truck at the intersection of West Virginia Route 10 and Rum Creek Road at approximately 4:30 PM.",
-      "url": "https://www.odmp.org/officer/27924-deputy-sheriff-caden-ryan-mullins"
     }
   ]
 }
