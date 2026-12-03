@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-02T14:31:23.853832+00:00",
+  "updated_at": "2026-12-03T14:36:37.711647+00:00",
   "officers": [
+    {
+      "name": "Police Officer Evan Sands",
+      "agency": "Barnegat Township Police Department | NJ",
+      "eow": "December 2, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27943/300/c-evan-sands.jpg",
+      "story": "Police Officer Evan Sands was shot and killed while attempting to pull over a man wanted for shooting four people earlier that night. On December 1, 2026 around 11:56 p.m., the Stafford Township Police Department received multiple calls involving a shooting at a residence in Manahawkin.",
+      "url": "https://www.odmp.org/officer/27943-police-officer-evan-sands"
+    },
     {
       "name": "Detective Alan Smith",
       "agency": "Palm Beach County Sheriff's Office | FL",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27932/300/c_M_Acheson.png",
       "story": "Deputy Sheriff Mason Acheson succumbed to gunshot wounds he received while responding to a domestic violence call on November 3, 2026. Around 2:25 p.m., deputies responded to a female victim stating she had been shot at the 18700 block of South Smythe Road in Spangle.",
       "url": "https://www.odmp.org/officer/27932-deputy-sheriff-mason-acheson"
-    },
-    {
-      "name": "Deputy Sheriff Ryan Terpsma",
-      "agency": "Lincoln County Sheriff's Office | MT",
-      "eow": "October 30, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27926/300/c_ryan-terpsma.jpg",
-      "story": "Deputy Sheriff Ryan Terpsma was shot and killed while responding to a disturbance call at 119 Lone Pine Trail in Eureka. Around 8:23 p.m., Deputy Terpsma and a Eureka police officer arrived at the home and were fired upon by a man inside the home.",
-      "url": "https://www.odmp.org/officer/27926-deputy-sheriff-ryan-terpsma"
     }
   ]
 }
