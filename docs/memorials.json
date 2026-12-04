@@ -1,13 +1,21 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-03T14:36:37.711647+00:00",
+  "updated_at": "2026-12-04T20:55:12.646011+00:00",
   "officers": [
+    {
+      "name": "Reserve Deputy Constable Tommy Wilks, Jr.",
+      "agency": "Harris County Constable's Office - Precinct 2 | TX",
+      "eow": "December 3, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27944/300/c_wilks.jpg",
+      "story": "Reserve Deputy Constable Tommy Wilks was killed in a motorcycle crash while escorting an oversize load in Decatur. Reserve Deputy Wilks had served with the Harris County Constable's Office - Precinct 2 for two years and previously served with the Harris County Sheriff's Office for 33 years.",
+      "url": "https://www.odmp.org/officer/27944-reserve-deputy-constable-tommy-wilks-jr"
+    },
     {
       "name": "Police Officer Evan Sands",
       "agency": "Barnegat Township Police Department | NJ",
       "eow": "December 2, 2026",
       "photo": "https://www.odmp.org/media/image/officer/27943/300/c-evan-sands.jpg",
-      "story": "Police Officer Evan Sands was shot and killed while attempting to pull over a man wanted for shooting four people earlier that night. On December 1, 2026 around 11:56 p.m., the Stafford Township Police Department received multiple calls involving a shooting at a residence in Manahawkin.",
+      "story": "Police Officer Evan Sands was shot and killed while attempting to pull over a man wanted for shooting four people earlier that night. On December 1, 2026, around 11:56 p.m., the Stafford Township Police Department received multiple calls involving a shooting at a residence in Manahawkin.",
       "url": "https://www.odmp.org/officer/27943-police-officer-evan-sands"
     },
     {
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27930/300/c_thomas-denton.jpg",
       "story": "Police Officer Thomas Denton died during a training exercise in Huntington Beach around 11:00 a.m. Officer Denton was transported to Orange Coast Medical Center, where he was pronounced deceased.",
       "url": "https://www.odmp.org/officer/27930-police-officer-thomas-denton"
-    },
-    {
-      "name": "Deputy Sheriff Mason Acheson",
-      "agency": "Spokane County Sheriff's Office | WA",
-      "eow": "November 4, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27932/300/c_M_Acheson.png",
-      "story": "Deputy Sheriff Mason Acheson succumbed to gunshot wounds he received while responding to a domestic violence call on November 3, 2026. Around 2:25 p.m., deputies responded to a female victim stating she had been shot at the 18700 block of South Smythe Road in Spangle.",
-      "url": "https://www.odmp.org/officer/27932-deputy-sheriff-mason-acheson"
     }
   ]
 }
