@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-04T20:55:12.646011+00:00",
+  "updated_at": "2026-12-05T20:34:32.080649+00:00",
   "officers": [
+    {
+      "name": "Chief of Police Craig Bell",
+      "agency": "Elko New Market Police Department | MN",
+      "eow": "December 4, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27945/300/c_craig-bell.jpg",
+      "story": "Chief of Police Craig Bell was shot and killed while investigating a suspicious person near West 45th Street and Harriet Avenue South in Minneapolis. Around 6:00 a.m., Chief Bell approached a subject who was attempting to break into a vehicle.",
+      "url": "https://www.odmp.org/officer/27945-chief-of-police-craig-bell"
+    },
     {
       "name": "Reserve Deputy Constable Tommy Wilks, Jr.",
       "agency": "Harris County Constable's Office - Precinct 2 | TX",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27931/300/c_0.png",
       "story": "Police Agent Nick Graham was shot and killed while responding to a suspicious person near Wadsworth Boulevard and West Colfax Avenue in Lakewood. Around 6:30 p.m., police agents followed a man who they believed to be involved in an earlier hit-and-run incident.",
       "url": "https://www.odmp.org/officer/27931-police-agent-nicholas-allen-graham"
-    },
-    {
-      "name": "Police Officer Thomas Denton",
-      "agency": "Los Angeles Police Department | CA",
-      "eow": "November 5, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27930/300/c_thomas-denton.jpg",
-      "story": "Police Officer Thomas Denton died during a training exercise in Huntington Beach around 11:00 a.m. Officer Denton was transported to Orange Coast Medical Center, where he was pronounced deceased.",
-      "url": "https://www.odmp.org/officer/27930-police-officer-thomas-denton"
     }
   ]
 }
