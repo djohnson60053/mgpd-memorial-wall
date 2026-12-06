@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-05T20:34:32.080649+00:00",
+  "updated_at": "2026-12-06T20:36:34.098372+00:00",
   "officers": [
+    {
+      "name": "Deputy Sheriff Adolfo Mijares",
+      "agency": "Midland County Sheriff's Office | TX",
+      "eow": "December 6, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27946/300/c_mijares.jpg",
+      "story": "Deputy Sheriff Adolfo Mijares was shot and killed while responding to a domestic disturbance near Interstate 20 and FM 1788 in Midland around 2:45 a.m.",
+      "url": "https://www.odmp.org/officer/27946-deputy-sheriff-adolfo-mijares"
+    },
     {
       "name": "Chief of Police Craig Bell",
       "agency": "Elko New Market Police Department | MN",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27929/300/c_deputy-perry.png",
       "story": "Deputy Sheriff Parker Perry succumbed to gunshot wounds he received while responding to a domestic violence call on November 3, 2026. Around 2:25 p.m., deputies responded to a female victim stating she had been shot at the 18700 block of South Smythe Road in Spangle.",
       "url": "https://www.odmp.org/officer/27929-deputy-sheriff-parker-perry"
-    },
-    {
-      "name": "Police Agent Nicholas Allen Graham",
-      "agency": "Lakewood Police Department | CO",
-      "eow": "November 5, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27931/300/c_0.png",
-      "story": "Police Agent Nick Graham was shot and killed while responding to a suspicious person near Wadsworth Boulevard and West Colfax Avenue in Lakewood. Around 6:30 p.m., police agents followed a man who they believed to be involved in an earlier hit-and-run incident.",
-      "url": "https://www.odmp.org/officer/27931-police-agent-nicholas-allen-graham"
     }
   ]
 }
