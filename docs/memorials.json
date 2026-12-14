@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-13T04:32:25.912899+00:00",
+  "updated_at": "2026-12-14T03:48:56.032034+00:00",
   "officers": [
+    {
+      "name": "Deputy Sheriff Steven Vereen",
+      "agency": "St. Johns County Sheriff's Office | FL",
+      "eow": "December 13, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27947/300/vereen-steven.png",
+      "story": "Deputy Sheriff Steven Vereen was killed in a crash on I95 near County Road 210 at approximately 12:30 a.m. Deputy Sheriff Vereen's patrol car collided with a disabled vehicle on northbound I95 as he was responding to reports of a multi-vehicle crash.",
+      "url": "https://www.odmp.org/officer/27947-deputy-sheriff-steven-vereen"
+    },
     {
       "name": "Deputy Sheriff Adolfo Mijares",
       "agency": "Midland County Sheriff's Office | TX",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27942/300/c_Koenes.jpg",
       "story": "Sergeant Brian Koenes suffered a fatal heart attack while participating in physical training after completing a 12-hour shift. While on duty, Sergeant Koenes assisted with a mentally ill patient, responded to a medical emergency call, and was immediately dispatched to the scene of an active robbery in Fort Wright.",
       "url": "https://www.odmp.org/officer/27942-sergeant-brian-d-koenes"
-    },
-    {
-      "name": "Deputy Sheriff Parker Perry",
-      "agency": "Spokane County Sheriff's Office | WA",
-      "eow": "November 6, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27929/300/c_deputy-perry.png",
-      "story": "Deputy Sheriff Parker Perry succumbed to gunshot wounds he received while responding to a domestic violence call on November 3, 2026. Around 2:25 p.m., deputies responded to a female victim stating she had been shot at the 18700 block of South Smythe Road in Spangle.",
-      "url": "https://www.odmp.org/officer/27929-deputy-sheriff-parker-perry"
     }
   ]
 }
