@@ -1,7 +1,15 @@
 {
   "source": "https://www.odmp.org/",
-  "updated_at": "2026-12-20T17:21:54.834354+00:00",
+  "updated_at": "2026-12-21T21:06:26.314663+00:00",
   "officers": [
+    {
+      "name": "Officer Karson Wheeler",
+      "agency": "California Highway Patrol | CA",
+      "eow": "December 20, 2026",
+      "photo": "https://www.odmp.org/media/image/officer/27949/300/c_wheeler_karson.jpg",
+      "story": "Officer Karson Wheeler was struck and killed by a suspected impaired driver while responding to a disabled vehicle on Highway 4 near Railroad Avenue in Pittsburg, California.",
+      "url": "https://www.odmp.org/officer/27949-officer-karson-wheeler"
+    },
     {
       "name": "Deputy Sheriff Steven Vereen",
       "agency": "St. Johns County Sheriff's Office | FL",
@@ -73,14 +81,6 @@
       "photo": "https://www.odmp.org/media/image/officer/27936/300/james-devin.jpg",
       "story": "Sergeant Devin James was killed while assisting in a suspect pursuit on Hwy 258 N near the Hwy 13 intersection just before 9:00 pm. At approximately 8:20 pm, deputies from the Greene County Sheriff's Office were deployed to assist the Farmville Police Department with a pursuit that crossed into Greene County.",
       "url": "https://www.odmp.org/officer/27936-sergeant-devin-james"
-    },
-    {
-      "name": "Sergeant Brian D. Koenes",
-      "agency": "Ludlow Police Department | KY",
-      "eow": "November 9, 2026",
-      "photo": "https://www.odmp.org/media/image/officer/27942/300/c_Koenes.jpg",
-      "story": "Sergeant Brian Koenes suffered a fatal heart attack while participating in physical training after completing a 12-hour shift. While on duty, Sergeant Koenes assisted with a mentally ill patient, responded to a medical emergency call, and was immediately dispatched to the scene of an active robbery in Fort Wright.",
-      "url": "https://www.odmp.org/officer/27942-sergeant-brian-d-koenes"
     }
   ]
 }
